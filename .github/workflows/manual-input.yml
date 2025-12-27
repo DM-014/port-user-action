@@ -3,7 +3,7 @@ name: Manual Workflow with Inputs
 on:
   workflow_dispatch:
     inputs:
-      logLevel:
+      log_level:
         description: 'Log level'
         required: true
         default: 'warning'
@@ -12,12 +12,12 @@ on:
         - info
         - warning
         - debug
-      environment:
+      environment_to_deploy:
         description: 'Environment to deploy to'
         required: true
         default: 'staging'
         type: string
-      enableFeatureX:
+      enable_feature_x:
         description: 'Enable Feature X'
         required: false
         default: false
